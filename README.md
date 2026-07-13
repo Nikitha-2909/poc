@@ -1,25 +1,31 @@
-# POC - Login & Signup Forms
+# POC Authentication System
 
-This repository contains a simple Proof of Concept (POC) project demonstrating basic Login and Signup forms using HTML and CSS.
+A simple frontend Proof of Concept (POC) project demonstrating Login and Signup forms using HTML and CSS.
 
 ## Features
+
+- Home Page
 - Login Form
 - Signup Form
-- Simple and clean UI
-- HTML & CSS implementation
+- Responsive Design
+- Basic HTML Validation
 
 ## Technologies Used
+
 - HTML5
 - CSS3
 
-## Repository Structure
+## Project Structure
+
 ```
 poc/
-├── login.html
-├── signup.html
-├── style.css
-└── README.md
+│── index.html
+│── login.html
+│── signup.html
+│── style.css
+│── README.md
 ```
 
 ## Author
+
 Chandavena Nikitha

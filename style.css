@@ -1,28 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
 body{
-font-family:Arial;
-background:#f5f5f5;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
 }
 
 .container{
-width:300px;
-margin:80px auto;
-padding:20px;
-background:white;
-border-radius:10px;
-box-shadow:0 0 10px rgba(0,0,0,.2);
+    width:380px;
+    background:#fff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+    font-size:14px;
+}
+
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:bold;
+    color:#333;
 }
 
 input{
-width:100%;
-padding:10px;
-margin:10px 0;
+    width:100%;
+    padding:12px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+}
+
+input:focus{
+    border-color:#2563eb;
+    outline:none;
+    box-shadow:0 0 5px rgba(37,99,235,0.3);
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    font-size:14px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#2563eb;
+}
+
+.options a:hover{
+    text-decoration:underline;
 }
 
 button{
-width:100%;
-padding:10px;
-background:#2563eb;
-color:white;
-border:none;
-cursor:pointer;
+    width:100%;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+.bottom-text{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+}
+
+.bottom-text a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.bottom-text a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:420px){
+
+.container{
+    width:90%;
+    padding:25px;
+}
+.features{
+    margin:20px 0;
+    padding-left:20px;
+    color:#444;
+    line-height:1.8;
+}
+
+.features li{
+    list-style:none;
+}
+
 }
