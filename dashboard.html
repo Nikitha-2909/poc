@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | AuthX</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="assets/css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<h2>AuthX</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+
+<a href="#">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="profile.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-folder"></i>
+
+Projects
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Analytics
+
+</a>
+
+</li>
+
+<li>
+
+<a href="#">
+
+<i class="fa-solid fa-bell"></i>
+
+Notifications
+
+</a>
+
+</li>
+
+<li>
+
+<a href="settings.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</a>
+
+</li>
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- MAIN -->
+
+<main>
+
+<!-- TOPBAR -->
+
+<header>
+
+<div class="search">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+placeholder="Search...">
+
+</div>
+
+<div class="header-right">
+
+<i class="fa-regular fa-bell"></i>
+
+<i class="fa-regular fa-envelope"></i>
+
+<div class="profile">
+
+<img
+src="https://i.pravatar.cc/50"
+alt="profile">
+
+<span>Nikitha</span>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero-banner">
+
+<div class="hero-left">
+
+<span class="badge">
+<i class="fa-solid fa-circle-check"></i>
+Authentication Platform
+</span>
+
+<h1>
+Good Evening,
+Nikitha 👋
+</h1>
+
+<p>
+Monitor authentication, users, security metrics and application performance
+from one centralized dashboard.
+</p>
+
+<div class="hero-buttons">
+
+<button class="primary-btn">
+<i class="fa-solid fa-chart-line"></i>
+View Analytics
+</button>
+
+<button class="secondary-btn">
+<i class="fa-solid fa-user-plus"></i>
+Add User
+</button>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="hero-circle">
+
+<i class="fa-solid fa-shield-halved"></i>
+
+</div>
+
+<div class="floating-card">
+
+<h3>99.9%</h3>
+
+<p>Security Health</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="cards">
+
+<div class="card blue">
+
+<div>
+
+<h4>Total Users</h4>
+
+<h2>2,540</h2>
+
+<p>+12% this month</p>
+
+</div>
+
+<i class="fa-solid fa-users"></i>
+
+</div>
+
+<div class="card green">
+
+<div>
+
+<h4>Projects</h4>
+
+<h2>145</h2>
+
+<p>+8% growth</p>
+
+</div>
+
+<i class="fa-solid fa-folder-open"></i>
+
+</div>
+
+<div class="card purple">
+
+<div>
+
+<h4>Revenue</h4>
+
+<h2>$24.5K</h2>
+
+<p>+18% increase</p>
+
+</div>
+
+<i class="fa-solid fa-dollar-sign"></i>
+
+</div>
+
+<div class="card orange">
+
+<div>
+
+<h4>Security</h4>
+
+<h2>99.9%</h2>
+
+<p>Protected</p>
+
+</div>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="chart-card">
+
+<h2>Weekly Analytics</h2>
+
+<canvas id="salesChart"></canvas>
+
+</div>
+
+<div class="notification-card">
+
+<h2>Notifications</h2>
+
+<div class="notify">
+
+🔔 New user registered
+
+<span>2 mins</span>
+
+</div>
+
+<div class="notify">
+
+📂 Project uploaded
+
+<span>10 mins</span>
+
+</div>
+
+<div class="notify">
+
+🛡 Security Scan Completed
+
+<span>25 mins</span>
+
+</div>
+
+<div class="notify">
+
+📊 Report Generated
+
+<span>Today</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- QUICK ACTIONS -->
+
+<section class="quick-actions">
+
+<h2>
+
+Quick Actions
+
+</h2>
+
+<div class="action-grid">
+
+<button>
+
+<i class="fa-solid fa-user-plus"></i>
+
+Create User
+
+</button>
+
+<button>
+
+<i class="fa-solid fa-file-circle-plus"></i>
+
+New Project
+
+</button>
+
+<button>
+
+<i class="fa-solid fa-download"></i>
+
+Export Report
+
+</button>
+
+<button>
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</button>
+
+</div>
+
+</section>
+
+<section class="projects-section">
+
+<div class="projects">
+
+<h2>Recent Projects</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Project</th>
+
+<th>Status</th>
+
+<th>Progress</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Authentication API</td>
+
+<td>Running</td>
+
+<td>95%</td>
+
+</tr>
+
+<tr>
+
+<td>Dashboard UI</td>
+
+<td>In Progress</td>
+
+<td>80%</td>
+
+</tr>
+
+<tr>
+
+<td>User Management</td>
+
+<td>Testing</td>
+
+<td>60%</td>
+
+</tr>
+
+<tr>
+
+<td>Security Module</td>
+
+<td>Completed</td>
+
+<td>100%</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="team">
+
+<h2>Team Members</h2>
+
+<div class="member">
+
+<img src="https://i.pravatar.cc/60?img=1">
+
+<div>
+
+<h4>Nikitha</h4>
+
+<p>Frontend Developer</p>
+
+</div>
+
+</div>
+
+<div class="member">
+
+<img src="https://i.pravatar.cc/60?img=5">
+
+<div>
+
+<h4>Rahul</h4>
+
+<p>Backend Developer</p>
+
+</div>
+
+</div>
+
+<div class="member">
+
+<img src="https://i.pravatar.cc/60?img=8">
+
+<div>
+
+<h4>Priya</h4>
+
+<p>UI Designer</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RECENT ACTIVITY -->
+
+<section class="activity">
+
+<div class="left">
+
+<h2>
+
+Recent Activity
+
+</h2>
+
+<ul>
+
+<li>
+
+✔ User Login Successful
+
+<span>2 min ago</span>
+
+</li>
+
+<li>
+
+✔ New User Registered
+
+<span>8 min ago</span>
+
+</li>
+
+<li>
+
+✔ Dashboard Updated
+
+<span>25 min ago</span>
+
+</li>
+
+<li>
+
+✔ Profile Updated
+
+<span>1 hour ago</span>
+
+</li>
+
+<li>
+
+✔ Password Changed
+
+<span>Yesterday</span>
+
+</li>
+
+</ul>
+
+</div>
+
+<div class="right">
+
+<h2>
+
+Learning Progress
+
+</h2>
+
+<div class="progress">
+
+HTML
+
+<div class="bar">
+
+<div class="fill html"></div>
+
+</div>
+
+</div>
+
+<div class="progress">
+
+CSS
+
+<div class="bar">
+
+<div class="fill css"></div>
+
+</div>
+
+</div>
+
+<div class="progress">
+
+JavaScript
+
+<div class="bar">
+
+<div class="fill js"></div>
+
+</div>
+
+</div>
+
+<div class="progress">
+
+Spring Boot
+
+<div class="bar">
+
+<div class="fill spring"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 AuthX Dashboard
+
+</p>
+
+</footer>
+
+</main>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="assets/js/dashboard.js"></script>
+
+</body>
+
+</html>

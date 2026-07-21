@@ -4,42 +4,845 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>POC Authentication System</title>
-    <link rel="stylesheet" href="style.css">
+    <title>AuthX | Secure Authentication Platform</title>
+
+    <meta name="description"
+        content="Modern Authentication Platform built using HTML, CSS and JavaScript">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <!-- ================= NAVBAR ================= -->
 
-        <h2>POC Authentication System</h2>
+    <header class="header">
 
-        <p class="subtitle">
-            Welcome! This is a simple frontend project demonstrating Login and Signup forms using HTML and CSS.
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <span>AuthX</span>
+
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#features">Features</a></li>
+
+                <li><a href="#workflow">Workflow</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <div class="nav-buttons">
+
+            <a href="login.html" class="login-btn">
+                Login
+            </a>
+
+            <a href="signup.html" class="signup-btn">
+                Sign Up
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <span class="tag">
+
+                🚀 Secure Authentication Platform
+
+            </span>
+
+            <h1>
+
+                Build Modern Authentication
+
+                <span>
+
+                    Faster.
+
+                    Smarter.
+
+                    Secure.
+
+                </span>
+
+            </h1>
+
+            <p>
+
+                AuthX is a modern authentication portal designed
+                for developers and businesses to build secure,
+                scalable and responsive authentication systems.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="signup.html" class="primary-btn">
+
+                    Get Started
+
+                </a>
+
+                <a href="#features" class="secondary-btn">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+
+                    <h2>100%</h2>
+
+                    <span>Responsive</span>
+
+                </div>
+
+                <div>
+
+                    <h2>Fast</h2>
+
+                    <span>Performance</span>
+
+                </div>
+
+                <div>
+
+                    <h2>Secure</h2>
+
+                    <span>Authentication</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="glass-card">
+
+                <div class="top">
+
+                    <div class="circle red"></div>
+
+                    <div class="circle yellow"></div>
+
+                    <div class="circle green"></div>
+
+                </div>
+
+                <div class="login-preview">
+
+                    <h3>Welcome Back 👋</h3>
+
+                    <input type="email" placeholder="Email">
+
+                    <input type="password" placeholder="Password">
+
+                    <button>
+
+                        Login Securely
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TRUSTED ================= -->
+
+    <section class="trusted">
+
+        <p>
+
+            Trusted Technologies
+
         </p>
 
-        <ul class="features">
-            <li>✔ Simple Login Page</li>
-            <li>✔ User Registration</li>
-            <li>✔ Responsive Design</li>
-            <li>✔ HTML5 Form Validation</li>
-        </ul>
+        <div class="tech-stack">
 
-        <a href="login.html">
-            <button type="button">Login</button>
-        </a>
+            <span><i class="fa-brands fa-html5"></i> HTML5</span>
 
-        <br><br>
+            <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
 
-        <a href="signup.html">
-            <button type="button">Create Account</button>
-        </a>
+            <span><i class="fa-brands fa-js"></i> JavaScript</span>
 
-        <p class="bottom-text">
-            Built as a <strong>Proof of Concept (POC)</strong> using HTML5 & CSS3.
-        </p>
+            <span><i class="fa-brands fa-github"></i> GitHub</span>
 
-    </div>
+            <span><i class="fa-solid fa-lock"></i> Security</span>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section id="features" class="features">
+
+        <div class="section-title">
+
+            <span>
+
+                FEATURES
+
+            </span>
+
+            <h2>
+
+                Everything You Need
+
+            </h2>
+
+            <p>
+
+                Modern authentication experience with
+                premium user interface.
+
+            </p>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <h3>
+
+                    Secure Login
+
+                </h3>
+
+                <p>
+
+                    Enterprise-level authentication
+                    with modern UI.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-mobile-screen"></i>
+
+                <h3>
+
+                    Responsive Design
+
+                </h3>
+
+                <p>
+
+                    Optimized for desktop,
+                    tablet and mobile devices.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-gauge-high"></i>
+
+                <h3>
+
+                    High Performance
+
+                </h3>
+
+                <p>
+
+                    Lightweight pages with
+                    blazing fast loading speed.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h3>
+
+                    Smart Dashboard
+
+                </h3>
+
+                <p>
+
+                    Interactive analytics
+                    and beautiful widgets.
+
+                </p>
+
+            </div>
+                        <div class="feature-card">
+
+                <i class="fa-solid fa-cloud"></i>
+
+                <h3>
+
+                    Cloud Ready
+
+                </h3>
+
+                <p>
+
+                    Easily integrate with
+                    modern backend services.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-user-lock"></i>
+
+                <h3>
+
+                    User Management
+
+                </h3>
+
+                <p>
+
+                    Manage users, roles
+                    and permissions easily.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WORKFLOW ================= -->
+
+    <section id="workflow" class="workflow">
+
+        <div class="section-title">
+
+            <span>HOW IT WORKS</span>
+
+            <h2>Authentication Workflow</h2>
+
+            <p>
+
+                Simple authentication process designed
+                for modern applications.
+
+            </p>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="step">
+
+                <div class="number">1</div>
+
+                <h3>Create Account</h3>
+
+                <p>
+
+                    Register securely using your
+                    email address.
+
+                </p>
+
+            </div>
+
+            <div class="step">
+
+                <div class="number">2</div>
+
+                <h3>Email Verification</h3>
+
+                <p>
+
+                    Verify your account to
+                    activate authentication.
+
+                </p>
+
+            </div>
+
+            <div class="step">
+
+                <div class="number">3</div>
+
+                <h3>Secure Login</h3>
+
+                <p>
+
+                    Login using encrypted
+                    credentials.
+
+                </p>
+
+            </div>
+
+            <div class="step">
+
+                <div class="number">4</div>
+
+                <h3>Access Dashboard</h3>
+
+                <p>
+
+                    Manage your account from
+                    one dashboard.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="statistics">
+
+        <div class="stat-box">
+
+            <h2>10K+</h2>
+
+            <p>Users</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>99.9%</h2>
+
+            <p>Availability</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>24/7</h2>
+
+            <p>Support</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>100%</h2>
+
+            <p>Secure</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <div class="about-image">
+
+            <i class="fa-solid fa-shield-halved big-icon"></i>
+
+        </div>
+
+        <div class="about-content">
+
+            <span>ABOUT AUTHX</span>
+
+            <h2>
+
+                Security Meets Simplicity
+
+            </h2>
+
+            <p>
+
+                AuthX provides a clean,
+                scalable authentication interface
+                built using HTML, CSS and JavaScript.
+
+                Designed for learning,
+                internships and enterprise-ready
+                backend integration.
+
+            </p>
+
+            <ul>
+
+                <li>
+
+                    ✔ Professional UI
+
+                </li>
+
+                <li>
+
+                    ✔ Responsive Layout
+
+                </li>
+
+                <li>
+
+                    ✔ Easy Integration
+
+                </li>
+
+                <li>
+
+                    ✔ Backend Ready
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+
+    <section class="testimonials">
+
+        <div class="section-title">
+
+            <span>TESTIMONIALS</span>
+
+            <h2>
+
+                What Developers Say
+
+            </h2>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <p>
+
+                    "Beautiful authentication
+                    interface with modern UI."
+
+                </p>
+
+                <h4>
+
+                    Frontend Developer
+
+                </h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <p>
+
+                    "Easy to customize and
+                    backend ready."
+
+                </p>
+
+                <h4>
+
+                    Full Stack Developer
+
+                </h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <p>
+
+                    "Perfect project structure
+                    for beginners and professionals."
+
+                </p>
+
+                <h4>
+
+                    Software Engineer
+
+                </h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+        <!-- ================= FAQ ================= -->
+
+    <section class="faq">
+
+        <div class="section-title">
+
+            <span>FAQ</span>
+
+            <h2>Frequently Asked Questions</h2>
+
+        </div>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+
+                <h3>
+                    Is AuthX responsive?
+                </h3>
+
+                <p>
+                    Yes. AuthX is fully responsive and works on desktop,
+                    tablet and mobile devices.
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+                    Can I connect Spring Boot later?
+                </h3>
+
+                <p>
+                    Absolutely. This frontend is designed so it can easily
+                    connect to Spring Boot REST APIs.
+                </p>
+
+            </div>
+
+            <div class="faq-item">
+
+                <h3>
+                    Is this production ready?
+                </h3>
+
+                <p>
+                    The UI is production quality. Backend authentication,
+                    JWT and database integration can be added later.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CALL TO ACTION ================= -->
+
+    <section class="cta">
+
+        <div class="cta-box">
+
+            <h2>
+
+                Ready to Build Secure Authentication?
+
+            </h2>
+
+            <p>
+
+                Join thousands of developers creating
+                modern authentication systems.
+
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="signup.html" class="primary-btn">
+
+                    Create Account
+
+                </a>
+
+                <a href="login.html" class="secondary-btn">
+
+                    Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact">
+
+        <div class="section-title">
+
+            <span>CONTACT</span>
+
+            <h2>Let's Connect</h2>
+
+            <p>
+
+                We'd love to hear your feedback.
+
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Email</h3>
+
+                <p>support@authx.com</p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h3>Phone</h3>
+
+                <p>+91 98765 43210</p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>Location</h3>
+
+                <p>Hyderabad, India</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <h2>AuthX</h2>
+
+                <p>
+
+                    Secure Authentication Platform
+
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+                <a href="#features">Features</a>
+                <a href="#workflow">Workflow</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Signup</a>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Resources</h3>
+
+                <a href="#">Documentation</a>
+                <a href="#">API</a>
+                <a href="#">Support</a>
+                <a href="#">Privacy</a>
+
+            </div>
+
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <div class="icons">
+
+                    <a href="#"><i class="fab fa-github"></i></a>
+
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="copyright">
+
+            © 2026 AuthX. All Rights Reserved.
+            Designed by Nikitha.
+
+        </div>
+
+    </footer>
+
+    <script src="assets/js/main.js"></script>
 
 </body>
 
